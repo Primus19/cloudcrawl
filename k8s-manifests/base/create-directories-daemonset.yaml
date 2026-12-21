@@ -28,7 +28,9 @@ spec:
           echo "Directories created successfully" &&
           sleep infinity
         securityContext:
-          privileged: true
+          runAsNonRoot: true
+          readOnlyRootFilesystem: true
+          privileged: false
         volumeMounts:
         - name: host-root
           mountPath: /mnt/host
