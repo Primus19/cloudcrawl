@@ -44,3 +44,4 @@ EXPOSE 5000
 
 # Run the application using the wrapper script
 CMD ["python", "/app/run.py"]
+USER 10001
